@@ -1,0 +1,8 @@
+CREATE TABLE
+  IF NOT EXISTS fcm_job (
+    id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+    identifier VARCHAR(100) NOT NULL,
+    deliver_at DATETIME NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    UNIQUE KEY uniq_identifier (identifier)
+  );
